@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on SkelForm Blog</title>
+		<link>http://localhost:1313/posts/</link>
+		<description>Recent content in Posts on SkelForm Blog</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 16 Jul 2026 05:24:40 +0700</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Re-animating the 2D Skeletal Animation Space</title>
+				<link>http://localhost:1313/posts/reanimating/</link>
+				<pubDate>Thu, 16 Jul 2026 05:24:40 +0700</pubDate>
+				<guid>http://localhost:1313/posts/reanimating/</guid>
+				<description>&lt;p&gt;Having played Flash games in the 2010s, I was accustomed to the style and charm&#xA;of characters being rig-animated rather than the usual frame-by-frame. Being&#xA;your average programmer who could just barely draw up something fine, I wanted&#xA;to make rigs and take advantage of procedural animation (characters looking at&#xA;any angle, inverse kinematics, etc). This was apparently a big ask, as every&#xA;opportunity came with some major caveat.&lt;/p&gt;&#xA;&lt;p&gt;Let&amp;rsquo;s start with a bit of context; I primarily want to make my games using&#xA;&lt;a href=&#34;https://macroquad.rs&#34; target=&#34;_blank&#34;&gt;libraries.&lt;/a&gt;&#xA; These tend to be very simple frameworks, so&#xA;much so that they don&amp;rsquo;t have any &lt;a href=&#34;https://godot.org&#34; target=&#34;_blank&#34;&gt;visual editor&lt;/a&gt;&#xA; to lay&#xA;things out. This is fine as most visual work like&#xA;&lt;a href=&#34;https://mapeditor.org&#34; target=&#34;_blank&#34;&gt;level design,&lt;/a&gt;&#xA; &lt;a href=&#34;https://krita.org&#34; target=&#34;_blank&#34;&gt;textures,&lt;/a&gt;&#xA; etc. are&#xA;done in separate programs. Skeletal animation is no different, but the ecosystem&#xA;isn&amp;rsquo;t as bright.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
