@@ -95,3 +95,14 @@ figcaption {
     margin: 0;
   }
 }
+
+.footer {
+  background: #24193d;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+
+  .footer-container {
+    width: 48rem;
+  }
+}

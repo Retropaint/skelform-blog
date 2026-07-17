@@ -1,0 +1,11 @@
+<footer class="footer" role="contentinfo">
+    <div class="footer-container">
+        <a
+            class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline"
+            href="{{ .Site.Home.Permalink }}"
+        >
+            &copy; {{ with .Site.Copyright | compare.Default .Site.Title }} {{ .
+            | safe.HTML }} {{ now.Format "2006"}} {{ end }}
+        </a>
+    </div>
+</footer>
