@@ -4,6 +4,8 @@ title = 'Re-animating the 2D Skeletal Animation Space'
 draft = true
 +++
 
+## Where it All Began
+
 Having played Flash games in the 2010s, I was accustomed to the style and charm
 of characters being rig-animated rather than the usual frame-by-frame. Being
 your average programmer who could just barely draw up something passable, I
@@ -27,7 +29,7 @@ deformation; you'd say it's a steal if they weren't outright giving it away!
 Unfortunately no one's there to give it out anymore. Scroll down to the bottom
 of the barely-working site and you'll see this:
 
-{{< figure src="https://blog.skelform.org/wp-content/uploads/2026/07/image.png" width=500px class="centered" >}}
+![DragonBones](dragonbonescopyright.png)
 
 Even with other signs of life taken into consideration (eg; the
 [Twitter account](https://x.com/dragonbonesteam) made in 2020), it's clear that
@@ -42,8 +44,8 @@ Besides DragonBones, the other 'obvious' choice is
 [Spine.](https://esotericsoftware.com/) It's the ultimate animator, and I know
 it is because it costs almost three times my monthly rent!
 
-{{< figure src="https://blog.skelform.org/wp-content/uploads/2026/07/image-1.png" width=300px class="centered"
-    caption="That rent comparison was for $379, by the way" >}}
+![Spine Price](spineprice.png "300px")
+{{< caption content="That rent comparison was for $379, by the way" >}}
 
 The Essential version is still a whopping $80. No, it's not worth it just
 because the full version is so prohibitively overpriced. The Essential version
@@ -90,10 +92,9 @@ something that at least has a _chance_ at being carried forward when its no
 longer maintained by its original devs . With all this being said, I would like
 to introduce my solution:
 
-<strong>SkelForm</strong> - A free and open-source 2D skeletal animator for
-games.
+[<strong>SkelForm</strong> - A free and open-source 2D skeletal animator for games.](https://skelform.org)
 
-## Skeletal Animation for Everyone
+## Skeletal Animation for Everyone\*
 
 That's the tagline I'm building SkelForm (**Skel**etal **Form**ation) on - it's
 a bit cringy, but it helps to keep in mind that SkelForm should ideally be
@@ -105,7 +106,7 @@ on Windows, Mac, Linux, and... web! This is big not just because installation
 isn't required, but it also provides a fallback if downloaded versions don't
 support any particular platform (eg; FreeBSD, mobile, etc).
 
-Let's briefly go over what SkelForm has (so far):
+Let's briefly go over what else SkelForm has (so far):
 
 ### A Friendly UI
 
@@ -113,7 +114,8 @@ As mentioned previously, DragonBones' UI is confusing. It attempts to copy
 Spine's UI (which I'm also not a fan of) with an over-use of icons and no
 singular source for where properties can be edited:
 
-{{< figure src="/dragonbonesui.png" width=500px class="centered" caption="The bottom panel is used for 'basic' properties (green) while left is used for niche/advanced ones">}}
+![DragonBones' UI](dragonbonesui.png)
+{{< caption content="The bottom panel is used for 'basic' properties (green) while left is used for niche/advanced ones" >}}
 
 This layout has never made sense and I've never gotten used to it. What makes
 far more sense is Godot/Unity's design, which puts every editable property in 1
@@ -121,24 +123,25 @@ place:
 
 {{< html >}}
 
-<div style="display: flex">
-{{< figure src="https://blog.skelform.org/wp-content/uploads/2026/07/skf-1024x799.png" width=500px class="centered" >}}
-{{< figure src="https://blog.skelform.org/wp-content/uploads/2026/07/godot-1024x746.png" width=500px class="centered" >}}</div>
-<figcaption>SkelForm uses a similar UI structure as Godot/Unity; hierarchy (red) and properties (green) are split</figcaption>
+<div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem;">
+{{< img alt="test" link="skfui.png" width="350px" >}}
+{{< img alt="test" link="godotui.png" width="350px" >}}
+</div>
+<figcaption>hierarchy (red) and properties (green) can be found all in their own single place</figcaption>
+
 {{< /html >}}
 
-Certain properties like position, rotation, etc. can be edited by
-other means, but their numerical values (which are the most important) are on
-the right side like everything else. For a program whose only purpose is
-animating, it shouldn't be any more complicated than that.
+Certain properties like position, rotation, etc. can be edited by other means,
+but their numerical values (which are the most important) are on the right side
+like everything else. For a program whose only purpose is animating, it
+shouldn't be any more complicated than that.
 
-{{< figure
-src="https://blog.skelform.org/wp-content/uploads/2026/07/Screenshot-2026-07-14-at-23.43.35-1024x771.png"
-width=500px class="centered" caption="A worst-case instance of UI entropy for SkelForm" >}}
+![SkelForm UI at its worst](skfentropy.png)
+{{< caption content="A worst-case instance of UI entropy for SkelForm" >}}
 
-Managing the UI will only get harder as more features are added, but I
-think it's fine in spite of all the features that SkelForm currently has to
-offer. After all, it shouldn't be a lot.
+Managing the UI will only get harder as more features are added, but I think
+it's fine in spite of all the features that SkelForm currently has to offer.
+After all, it shouldn't be a lot.
 
 ### Lots of Features
 
@@ -163,9 +166,7 @@ As a developer it may seem daunting to see all of those runtime features and be
 expected to implement them. Don't worry, the 'Everybody' in the earlier tagline
 includes you.
 
-### Skeletal Animation for Everyone\*
-
-\*Including developers.
+### \*Developers Included
 
 Besides the [User Documentation](https://skelform.org/user-docs) which contains
 help for using the editor (as well as using complete runtimes), there's a
@@ -175,9 +176,7 @@ that is entirely dedicated to creating runtimes from scratch. While it's not
 super detailed and still missing a lot of explanations, it contains commented
 Typescript examples for every single implementation.
 
-{{< figure
-src="https://blog.skelform.org/wp-content/uploads/2026/07/image-3-1024x605.png"
-width=500px class="centered" >}}
+![Animate page of Dev Docs](skfdev.png)
 
 Although it's hard to market this as a selling point, being as friendly and
 transparent about every part of the runtime specification and implementation is
@@ -189,9 +188,8 @@ implementation that's easily documentable.
 To prove that all this documentation actually works, I've created not 1, not 2,
 but 9 different runtimes (4 generic and 4 engine)!
 
-{{< figure
-src="https://blog.skelform.org/wp-content/uploads/2026/07/image-4-1024x401.png"
-width=500px class="centered" caption="Runtimes for the big boys coming soon" >}}
+![SkelForm UI at its worst](skfruntimes.png)
+{{< caption content="Runtimes for the big boys coming soon" >}}
 
 You may be wondering why there isn't a Javascript game engine despite having a
 Javascript runtime. That one was created for the
@@ -260,7 +258,7 @@ to bring it to the masses. Yes, it sounds ambitious and a bit delusional, but I
 wouldn't have gone as far as I have if I didn't believe in it.
 
 If you've read up to this point, thank you. I would appreciate if you gave
-SkelForm and let me know what you think ([forums,](forum.skelform.org)
+SkelForm and let me know what you think ([forums,](https://forums.skelform.org)
 [itch,](https://retropaint.itch.io/skelform)
 [reddit,](https://www.reddit.com/r/SkelForm/) etc). Video tutorials are
 available in the [official YT channel](https://www.youtube.com/@SkelForm) if

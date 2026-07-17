@@ -7,6 +7,9 @@
             &copy; {{ with .Site.Copyright | compare.Default .Site.Title }} {{ .
             | safe.HTML }} {{ now.Format "2006"}} {{ end }}
         </a>
-        <div>Made by <a href="https://retropaint.net">Retropaint</a></div>
+        <div>
+            Made by
+            <a href="https://retropaint.net" target="_blank">Retropaint</a>
+        </div>
     </div>
 </footer>
