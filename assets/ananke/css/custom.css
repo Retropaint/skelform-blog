@@ -1,5 +1,6 @@
 p, ul {
   color: #ede8e8;
+  font-family: avenir;
 }
 
 h1, h2, h3, h4 {
@@ -7,21 +8,40 @@ h1, h2, h3, h4 {
   font-family: sans-serif;
 }
 
-time {
-  color: white;
+.athelas {
+  font-family: avenir;
 }
 
-.header-left {
+nav {
+  padding: 1.5rem;
+  background: #24193d;
   display: flex;
+  justify-content: center;
+}
+
+.header {
+  width: 48rem;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
 
-  img {
-    margin-right: 1rem;
+  .header-left {
+    display: flex;
+    align-items: center;
+
+    img {
+      margin-right: 1rem;
+    }
+  } 
+
+  a {
+    color: #ede8e8;
   }
 }
 
-.bg-black {
-  background: #291850;
+time {
+  color: white;
 }
 
 .bg-white {
@@ -44,7 +64,7 @@ time {
 }
 
 .bg-near-white {
-  background: #352060;
+  background: #2e1c56;
 }
 
 a {
@@ -68,6 +88,8 @@ figure {
 figcaption {
   font-size: 14px;
   text-align: center;
+  color: white;
+  font-family: avenir;
 
   p {
     margin: 0;
