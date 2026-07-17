@@ -1,13 +1,17 @@
-p, ul {
+p,
+ul {
   color: #ede8e8;
   font-family: avenir;
 }
 
 main {
-  padding-bottom: 8rem !important;
+  padding-bottom: 10rem !important;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
   color: #ede8e8;
   font-family: sans-serif;
 }
@@ -18,6 +22,16 @@ h1, h2, h3, h4 {
 
 img {
   max-width: 500px;
+
+  @media all and (max-width: 800px) {
+    max-width: 100%;
+  }
+}
+
+.web-player {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 nav {
@@ -41,7 +55,7 @@ nav {
     img {
       margin-right: 1rem;
     }
-  } 
+  }
 
   a {
     color: #ede8e8;
@@ -104,8 +118,6 @@ a {
   &.link {
     color: #caa7fe;
   }
-
-  
 }
 
 .nested-links a {
@@ -113,7 +125,7 @@ a {
 
   &:hover {
     color: #dfbcf5;
-  }  
+  }
 }
 
 figure {

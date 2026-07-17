@@ -5,6 +5,3 @@ theme = 'ananke'
 
 [params.ananke]
 custom_css = ["custom.css"]
-
-[params.meta]
-favicon = false
