@@ -105,13 +105,19 @@ on Windows, Mac, Linux, and... web! This is big not just because installation
 isn't required, but it also provides a fallback if downloaded versions don't
 support any particular platform (eg; FreeBSD, mobile, etc).
 
-Here's a brief overview of what SkelForm has to offer:
+Let's briefly go over what SkelForm has (so far):
 
 ### A Friendly UI
 
-I mentioned that DragonBones' UI is confusing, and that complaint did not go in
-vain; SkelForm's UI was based on Godot/Unity's editors, which make a clear
-separation between object hierarchy and properties:
+As mentioned previously, DragonBones' UI is confusing. It attempts to copy
+Spine's UI (which I'm also not a fan of) with an over-use of icons and no
+singular source for where properties can be edited:
+
+{{< figure src="/dragonbonesui.png" width=500px class="centered" caption="The bottom panel is used for 'basic' properties (green) while left is used for niche/advanced ones">}}
+
+This layout has never made sense and I've never gotten used to it. What makes
+far more sense is Godot/Unity's design, which puts every editable property in 1
+place:
 
 {{< html >}}
 
@@ -121,18 +127,18 @@ separation between object hierarchy and properties:
 <figcaption>SkelForm uses a similar UI structure as Godot/Unity; hierarchy (red) and properties (green) are split</figcaption>
 {{< /html >}}
 
-The UI across the program trades some 'efficiency' for familiarity; many
-elements like the edit modes (Move, Rotate, Scale) and Armature/Animation modes
-could have been icons and/or been in a single bar, but laying them out as text
-and spreading them across the UI ensures that no single part is overwhelming.
+Certain properties like position, rotation, etc. can be edited by
+other means, but their numerical values (which are the most important) are on
+the right side like everything else. For a program whose only purpose is
+animating, it shouldn't be any more complicated than that.
 
 {{< figure
 src="https://blog.skelform.org/wp-content/uploads/2026/07/Screenshot-2026-07-14-at-23.43.35-1024x771.png"
 width=500px class="centered" caption="A worst-case instance of UI entropy for SkelForm" >}}
 
-Of course this will only get harder as more features are added, but I think it's
-fine in spite of all the features that SkelForm currently has to offer. After
-all, it shouldn't be a lot.
+Managing the UI will only get harder as more features are added, but I
+think it's fine in spite of all the features that SkelForm currently has to
+offer. After all, it shouldn't be a lot.
 
 ### Lots of Features
 
