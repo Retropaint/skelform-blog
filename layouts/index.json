@@ -1,0 +1,5 @@
+{{- $.Scratch.Add "index" slice -}}
+{{- range .Site.RegularPages -}}
+{{- $.Scratch.Add "index" (dict "uri" .Permalink "desc" .Description "title" .Title "tags" .Params.tags "categories" .Params.tags "date" .Params.date) -}}
+{{- end -}}
+{{- $.Scratch.Get "index" | jsonify -}}

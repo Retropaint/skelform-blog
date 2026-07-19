@@ -2,6 +2,7 @@
 date = '2026-07-16T05:24:40+07:00'
 title = 'Re-animating the 2D Skeletal Animation Space'
 draft = false
+description = "A new challenger is approaching in the ring of 2D skeletal animation"
 +++
 
 ## Where it All Began
@@ -187,7 +188,7 @@ SkelForm, it's most likely because I haven't yet figured out a practical
 implementation that's easily documentable.
 
 To prove that all this documentation actually works, I've created not 1, not 2,
-but 9 different runtimes (4 generic and 4 engine)!
+but 8 different runtimes (4 generic and 4 engine)!
 
 ![SkelForm UI at its worst](skfruntimes.png)
 {{< caption content="Runtimes for the big boys coming soon" >}}
@@ -275,7 +276,8 @@ to bring it to the masses. Yes, it sounds ambitious and a bit delusional, but I
 wouldn't have gone as far as I have if I didn't believe in it.
 
 If you've read up to this point, thank you. I would appreciate if you gave
-SkelForm a try and let me know what you think ([forums,](https://forums.skelform.org)
+SkelForm a try and let me know what you think
+([forums,](https://forums.skelform.org)
 [itch,](https://retropaint.itch.io/skelform)
 [reddit,](https://www.reddit.com/r/SkelForm/) etc). Video tutorials are
 available in the [official YT channel](https://www.youtube.com/@SkelForm) if

@@ -1,7 +1,11 @@
-baseURL = 'https://example.org/blog'
+baseURL = 'https://skelform.org/blog'
 locale = 'en-us'
 title = 'SkelForm Blog'
 theme = 'ananke'
 
 [params.ananke]
 custom_css = ["custom.css"]
+
+[outputs]
+home = [ "HTML", "JSON"]
+page = [ "HTML"]
